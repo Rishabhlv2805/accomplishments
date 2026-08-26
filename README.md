@@ -2,217 +2,260 @@
 
 Certificates earned by [Rishabh Sharma](https://github.com/Rishabhlv2805).
 
-Each entry has a **verify / statement** link (not just a PDF). Specializations are listed first, then the individual courses that make them up, then DataCamp.
+Duration is the **official listed length** of each course (Coursera hours / DataCamp statement). Specialization rows sum their courses and are not extra hours on top of the individual course rows.
+
+| | Count | Listed time |
+|--|------:|------------:|
+| Coursera specializations | 2 | ML 95 hrs · Math for ML 58 hrs |
+| Unique Coursera courses | 7 | 154 hrs |
+| DataCamp courses | 12 | 43 hrs |
+| **Total unique course time** | **19** | **~197 hrs** |
+
+Click a thumbnail for the PDF. **Verify** is the official credential page.
+
+---
+
+## Index
+
+| Preview | Certificate | Duration | Completed | Links |
+|:-------:|-------------|----------:|:---------:|-------|
+| <a href="./coursera-stanford-machine-learning-specialization.pdf"><img src="images/coursera-stanford-machine-learning-specialization.jpg" width="140" alt="ML Specialization"></a> | **Machine Learning Specialization**<br>Stanford Online · DeepLearning.AI | 95 hrs<br>(3 courses) | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/specialization/C4NCW1K7UDEG) · [PDF](./coursera-stanford-machine-learning-specialization.pdf) |
+| <a href="./coursera-imperial-mathematics-for-ml-specialization.pdf"><img src="images/coursera-imperial-mathematics-for-ml-specialization.jpg" width="140" alt="Math for ML Specialization"></a> | **Mathematics for Machine Learning**<br>Imperial College London | 58 hrs<br>(3 courses) | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/specialization/DVYL3QC0XBZU) · [PDF](./coursera-imperial-mathematics-for-ml-specialization.pdf) |
+| <a href="./coursera-stanford-supervised-ml-regression-classification.pdf"><img src="images/coursera-stanford-supervised-ml-regression-classification.jpg" width="140" alt="Supervised ML"></a> | **Supervised Machine Learning: Regression and Classification**<br>DeepLearning.AI · Stanford | 33 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/ZMF61TUS1X3X) · [PDF](./coursera-stanford-supervised-ml-regression-classification.pdf) |
+| <a href="./coursera-stanford-advanced-learning-algorithms.pdf"><img src="images/coursera-stanford-advanced-learning-algorithms.jpg" width="140" alt="Advanced Learning Algorithms"></a> | **Advanced Learning Algorithms**<br>DeepLearning.AI · Stanford | 34 hrs | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/V74F875H0WLU) · [PDF](./coursera-stanford-advanced-learning-algorithms.pdf) |
+| <a href="./coursera-stanford-unsupervised-recommenders-rl.pdf"><img src="images/coursera-stanford-unsupervised-recommenders-rl.jpg" width="140" alt="Unsupervised / Rec / RL"></a> | **Unsupervised Learning, Recommenders, Reinforcement Learning**<br>DeepLearning.AI · Stanford | 28 hrs | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/VZDK2DWE2YP9) · [PDF](./coursera-stanford-unsupervised-recommenders-rl.pdf) |
+| <a href="./coursera-imperial-mathematics-for-ml-linear-algebra.pdf"><img src="images/coursera-imperial-mathematics-for-ml-linear-algebra.jpg" width="140" alt="Linear Algebra"></a> | **Mathematics for Machine Learning: Linear Algebra**<br>Imperial College London | 19 hrs | 24 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/SPQKZIL1KDFW) · [PDF](./coursera-imperial-mathematics-for-ml-linear-algebra.pdf) |
+| <a href="./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf"><img src="images/coursera-imperial-mathematics-for-ml-multivariate-calculus.jpg" width="140" alt="Multivariate Calculus"></a> | **Mathematics for Machine Learning: Multivariate Calculus**<br>Imperial College London | 18 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/NKCJ21UB2K90) · [PDF](./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf) |
+| <a href="./coursera-imperial-mathematics-for-ml-pca.pdf"><img src="images/coursera-imperial-mathematics-for-ml-pca.jpg" width="140" alt="PCA"></a> | **Mathematics for Machine Learning: PCA**<br>Imperial College London | 21 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/RJS06DZMLXB5) · [PDF](./coursera-imperial-mathematics-for-ml-pca.pdf) |
+| <a href="./coursera-google-introduction-to-ai.pdf"><img src="images/coursera-google-introduction-to-ai.jpg" width="140" alt="Introduction to AI"></a> | **Introduction to AI**<br>Google | 1 hr | 24 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/9ER0NWZ6F896) · [PDF](./coursera-google-introduction-to-ai.pdf) |
+| <a href="./datacamp-introduction-to-importing-data-in-python.pdf"><img src="images/datacamp-introduction-to-importing-data-in-python.jpg" width="160" alt="Importing Data"></a> | **Introduction to Importing Data in Python**<br>DataCamp | 3 hrs | 27 Jan 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/baa0abd7c4e7be17392849ad92aee013b7bad469) · [PDF](./datacamp-introduction-to-importing-data-in-python.pdf) |
+| <a href="./datacamp-intermediate-importing-data-in-python.pdf"><img src="images/datacamp-intermediate-importing-data-in-python.jpg" width="160" alt="Intermediate Importing"></a> | **Intermediate Importing Data in Python**<br>DataCamp | 2 hrs | 1 Feb 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/55f3184c90c0a9dcd357192a5881ccf0ab1b6a34) · [PDF](./datacamp-intermediate-importing-data-in-python.pdf) |
+| <a href="./datacamp-cleaning-data-in-python.pdf"><img src="images/datacamp-cleaning-data-in-python.jpg" width="160" alt="Cleaning Data"></a> | **Cleaning Data in Python**<br>DataCamp | 4 hrs | 4 Feb 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/d3b7c304f07ae7cdf3986cf8f23c736e2fd6991e) · [PDF](./datacamp-cleaning-data-in-python.pdf) |
+| <a href="./datacamp-reshaping-data-with-pandas.pdf"><img src="images/datacamp-reshaping-data-with-pandas.jpg" width="160" alt="Reshaping Data"></a> | **Reshaping Data with pandas**<br>DataCamp | 4 hrs | 8 Feb 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/b12454cf82842d18f6e4517fbb0e0ccc4a727d31) · [PDF](./datacamp-reshaping-data-with-pandas.pdf) |
+| <a href="./datacamp-unsupervised-learning-in-python.pdf"><img src="images/datacamp-unsupervised-learning-in-python.jpg" width="160" alt="Unsupervised Learning"></a> | **Unsupervised Learning in Python**<br>DataCamp | 4 hrs | 20 Feb 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/618bd0b6ccfe52f03afe18b95bc3d5e7a0066d66) · [PDF](./datacamp-unsupervised-learning-in-python.pdf) |
+| <a href="./datacamp-linear-classifiers-in-python.pdf"><img src="images/datacamp-linear-classifiers-in-python.jpg" width="160" alt="Linear Classifiers"></a> | **Linear Classifiers in Python**<br>DataCamp | 4 hrs | 20 Feb 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/511201e547f2cff644c9491cd34aea3249a6c33a) · [PDF](./datacamp-linear-classifiers-in-python.pdf) |
+| <a href="./datacamp-machine-learning-with-tree-based-models.pdf"><img src="images/datacamp-machine-learning-with-tree-based-models.jpg" width="160" alt="Tree-Based Models"></a> | **Machine Learning with Tree-Based Models in Python**<br>DataCamp | 5 hrs | 2 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/98dd51257881d47e4467f11ad3331ab9cd4688ef) · [PDF](./datacamp-machine-learning-with-tree-based-models.pdf) |
+| <a href="./datacamp-introduction-to-deep-learning-in-python.pdf"><img src="images/datacamp-introduction-to-deep-learning-in-python.jpg" width="160" alt="Deep Learning"></a> | **Introduction to Deep Learning in Python**<br>DataCamp | 4 hrs | 20 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/f5fb68ad69a5da998f4d69faf5ab4ae6ff37ed01) · [PDF](./datacamp-introduction-to-deep-learning-in-python.pdf) |
+| <a href="./datacamp-introduction-to-power-bi.pdf"><img src="images/datacamp-introduction-to-power-bi.jpg" width="160" alt="Power BI"></a> | **Introduction to Power BI**<br>DataCamp | 4 hrs | 22 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/bc23d33c7da6efdef602031a1995ddbb7816f152) · [PDF](./datacamp-introduction-to-power-bi.pdf) |
+| <a href="./datacamp-data-visualization-in-power-bi.pdf"><img src="images/datacamp-data-visualization-in-power-bi.jpg" width="160" alt="Data Viz Power BI"></a> | **Data Visualization in Power BI**<br>DataCamp | 3 hrs | 22 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/2c4bb297e28e6d82f18ccf19e8fd04bc7cf4c1cf) · [PDF](./datacamp-data-visualization-in-power-bi.pdf) |
+| <a href="./datacamp-understanding-data-visualization.pdf"><img src="images/datacamp-understanding-data-visualization.jpg" width="160" alt="Understanding Data Viz"></a> | **Understanding Data Visualization**<br>DataCamp | 2 hrs | 29 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/4d30366a99ea3999aa975f1fab078b2bd689c32b) · [PDF](./datacamp-understanding-data-visualization.pdf) |
+| <a href="./datacamp-extreme-gradient-boosting-with-xgboost.pdf"><img src="images/datacamp-extreme-gradient-boosting-with-xgboost.jpg" width="160" alt="XGBoost"></a> | **Extreme Gradient Boosting with XGBoost**<br>DataCamp | 4 hrs | 8 Apr 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/14a00c0820b786ccc6b4fdc07e3e93963d42b981) · [PDF](./datacamp-extreme-gradient-boosting-with-xgboost.pdf) |
 
 ---
 
 ## Coursera specializations
 
 ### Machine Learning Specialization
-**Stanford Online · DeepLearning.AI · Andrew Ng** · completed 26 Aug 2026 · 3 courses
+**Stanford Online · DeepLearning.AI · Andrew Ng** · **95 hrs** (33 + 34 + 28) · 26 Aug 2026
 
 [Verify specialization](https://www.coursera.org/account/accomplishments/specialization/C4NCW1K7UDEG) · [PDF](./coursera-stanford-machine-learning-specialization.pdf)
 
-Modern machine learning end to end: supervised learning (linear regression, logistic regression, neural networks, decision trees), unsupervised learning (clustering, anomaly detection), recommender systems, and reinforcement learning — plus practical habits for building models that actually work.
+<a href="./coursera-stanford-machine-learning-specialization.pdf"><img src="images/coursera-stanford-machine-learning-specialization.jpg" width="420" alt="Machine Learning Specialization certificate"></a>
 
-**Skills:** supervised & unsupervised learning · neural networks · decision trees / tree ensembles · clustering · anomaly detection · recommenders · reinforcement learning · bias–variance · regularization · evaluation
+Modern ML end to end: supervised learning (linear / logistic regression, neural nets, decision trees), unsupervised learning (clustering, anomaly detection), recommenders, and reinforcement learning — plus how to debug models in practice.
 
-Courses in this specialization:
+**Skills:** supervised & unsupervised learning · neural networks · tree ensembles · clustering · anomaly detection · recommenders · RL · bias–variance · regularization
 
-1. [Supervised Machine Learning: Regression and Classification](#supervised-machine-learning-regression-and-classification)
-2. [Advanced Learning Algorithms](#advanced-learning-algorithms)
-3. [Unsupervised Learning, Recommenders, Reinforcement Learning](#unsupervised-learning-recommenders-reinforcement-learning)
+| Course | Duration | Completed | Links |
+|--------|----------:|:---------:|-------|
+| Supervised Machine Learning: Regression and Classification | 33 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/ZMF61TUS1X3X) · [PDF](./coursera-stanford-supervised-ml-regression-classification.pdf) |
+| Advanced Learning Algorithms | 34 hrs | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/V74F875H0WLU) · [PDF](./coursera-stanford-advanced-learning-algorithms.pdf) |
+| Unsupervised Learning, Recommenders, Reinforcement Learning | 28 hrs | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/VZDK2DWE2YP9) · [PDF](./coursera-stanford-unsupervised-recommenders-rl.pdf) |
 
 ### Mathematics for Machine Learning
-**Imperial College London** · completed 25 Aug 2026 · 3 courses
+**Imperial College London** · **58 hrs** (19 + 18 + 21) · 25 Aug 2026
 
 [Verify specialization](https://www.coursera.org/account/accomplishments/specialization/DVYL3QC0XBZU) · [PDF](./coursera-imperial-mathematics-for-ml-specialization.pdf)
 
-Prerequisite math for data science and ML: represent data with linear algebra, summarise datasets and reduce dimensions with PCA, and solve optimisation problems used to train models (including simple neural nets).
+<a href="./coursera-imperial-mathematics-for-ml-specialization.pdf"><img src="images/coursera-imperial-mathematics-for-ml-specialization.jpg" width="420" alt="Mathematics for Machine Learning Specialization certificate"></a>
 
-**Skills:** vectors & matrices · eigenvalues · multivariate calculus · gradients · optimisation · PCA / dimensionality reduction
+Prerequisite math for ML: represent data with linear algebra, reduce dimensions with PCA, and use calculus/optimisation to train models.
 
-Courses in this specialization:
+**Skills:** vectors & matrices · eigenvalues · multivariate calculus · gradients · optimisation · PCA
 
-1. [Linear Algebra](#mathematics-for-machine-learning-linear-algebra)
-2. [Multivariate Calculus](#mathematics-for-machine-learning-multivariate-calculus)
-3. [PCA](#mathematics-for-machine-learning-pca)
+| Course | Duration | Completed | Links |
+|--------|----------:|:---------:|-------|
+| Linear Algebra | 19 hrs | 24 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/SPQKZIL1KDFW) · [PDF](./coursera-imperial-mathematics-for-ml-linear-algebra.pdf) |
+| Multivariate Calculus | 18 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/NKCJ21UB2K90) · [PDF](./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf) |
+| PCA | 21 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/RJS06DZMLXB5) · [PDF](./coursera-imperial-mathematics-for-ml-pca.pdf) |
 
 ---
 
 ## Coursera courses
 
 ### Supervised Machine Learning: Regression and Classification
-**DeepLearning.AI · Stanford Online** · 25 Aug 2026
+**33 hrs** · 25 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/ZMF61TUS1X3X) · [PDF](./coursera-stanford-supervised-ml-regression-classification.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/ZMF61TUS1X3X) · [PDF](./coursera-stanford-supervised-ml-regression-classification.pdf)
+<a href="./coursera-stanford-supervised-ml-regression-classification.pdf"><img src="images/coursera-stanford-supervised-ml-regression-classification.jpg" width="420" alt="Supervised ML certificate"></a>
 
-Build and train supervised models for regression and classification. Covers linear regression, logistic regression, gradient descent, and how to diagnose underfitting / overfitting.
+Linear and logistic regression, gradient descent, and diagnosing under/overfitting.
 
-**Skills:** linear regression · logistic regression · gradient descent · cost functions · regularization · feature scaling · train/dev thinking
+**Skills:** linear regression · logistic regression · gradient descent · regularization · feature scaling
 
 ### Advanced Learning Algorithms
-**DeepLearning.AI · Stanford Online** · 26 Aug 2026
+**34 hrs** · 26 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/V74F875H0WLU) · [PDF](./coursera-stanford-advanced-learning-algorithms.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/V74F875H0WLU) · [PDF](./coursera-stanford-advanced-learning-algorithms.pdf)
+<a href="./coursera-stanford-advanced-learning-algorithms.pdf"><img src="images/coursera-stanford-advanced-learning-algorithms.jpg" width="420" alt="Advanced Learning Algorithms certificate"></a>
 
-Neural networks (including TensorFlow-style training), decision trees, random forests, and XGBoost. Emphasis on error analysis, bias vs variance, and picking the next experiment.
+Neural nets, decision trees, random forests, XGBoost, and ML error analysis.
 
-**Skills:** neural networks · TensorFlow intuition · decision trees · random forests · XGBoost · model diagnostics · ML strategy
+**Skills:** neural networks · TensorFlow intuition · trees · random forests · XGBoost · diagnostics
 
 ### Unsupervised Learning, Recommenders, Reinforcement Learning
-**DeepLearning.AI · Stanford Online** · 26 Aug 2026
+**28 hrs** · 26 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/VZDK2DWE2YP9) · [PDF](./coursera-stanford-unsupervised-recommenders-rl.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/VZDK2DWE2YP9) · [PDF](./coursera-stanford-unsupervised-recommenders-rl.pdf)
+<a href="./coursera-stanford-unsupervised-recommenders-rl.pdf"><img src="images/coursera-stanford-unsupervised-recommenders-rl.jpg" width="420" alt="Unsupervised / recommenders / RL certificate"></a>
 
-Clustering and anomaly detection when labels are missing; content-based and collaborative filtering recommenders; intro to reinforcement learning and sequential decision making.
+Clustering and anomaly detection, collaborative / content-based recommenders, intro to RL.
 
-**Skills:** K-means · anomaly detection · collaborative filtering · content-based recommenders · reinforcement learning
+**Skills:** K-means · anomaly detection · collaborative filtering · reinforcement learning
 
 ### Mathematics for Machine Learning: Linear Algebra
-**Imperial College London** · 24 Aug 2026
+**19 hrs** · 24 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/SPQKZIL1KDFW) · [PDF](./coursera-imperial-mathematics-for-ml-linear-algebra.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/SPQKZIL1KDFW) · [PDF](./coursera-imperial-mathematics-for-ml-linear-algebra.pdf)
+<a href="./coursera-imperial-mathematics-for-ml-linear-algebra.pdf"><img src="images/coursera-imperial-mathematics-for-ml-linear-algebra.jpg" width="420" alt="Linear Algebra certificate"></a>
 
-Represent data as vectors and matrices. Change of basis, eigenvalues/eigenvectors, and why linear algebra is the language of ML models.
+Vectors, matrices, eigenvalues — data as linear algebra.
 
-**Skills:** vectors · matrices · linear transformations · eigenvalues · data as linear algebra
+**Skills:** vectors · matrices · linear transformations · eigenvalues
 
 ### Mathematics for Machine Learning: Multivariate Calculus
-**Imperial College London** · 25 Aug 2026
+**18 hrs** · 25 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/NKCJ21UB2K90) · [PDF](./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/NKCJ21UB2K90) · [PDF](./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf)
+<a href="./coursera-imperial-mathematics-for-ml-multivariate-calculus.pdf"><img src="images/coursera-imperial-mathematics-for-ml-multivariate-calculus.jpg" width="420" alt="Multivariate Calculus certificate"></a>
 
-Partial derivatives, the chain rule, Jacobians, and using gradients to optimise a model — the calculus behind gradient descent.
+Partial derivatives, chain rule, and gradients used to train models.
 
-**Skills:** partial derivatives · gradients · chain rule · optimisation · training as calculus
+**Skills:** partial derivatives · gradients · chain rule · optimisation
 
 ### Mathematics for Machine Learning: PCA
-**Imperial College London** · 25 Aug 2026
+**21 hrs** · 25 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/RJS06DZMLXB5) · [PDF](./coursera-imperial-mathematics-for-ml-pca.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/RJS06DZMLXB5) · [PDF](./coursera-imperial-mathematics-for-ml-pca.pdf)
+<a href="./coursera-imperial-mathematics-for-ml-pca.pdf"><img src="images/coursera-imperial-mathematics-for-ml-pca.jpg" width="420" alt="PCA certificate"></a>
 
-Summarise high-dimensional data and project it onto lower-dimensional spaces with principal component analysis.
+Project high-dimensional data onto principal components.
 
-**Skills:** covariance · principal components · dimensionality reduction · PCA
+**Skills:** covariance · principal components · dimensionality reduction
 
 ### Introduction to AI
-**Google** · 24 Aug 2026
+**1 hr** · 24 Aug 2026 · [Verify](https://www.coursera.org/account/accomplishments/verify/9ER0NWZ6F896) · [PDF](./coursera-google-introduction-to-ai.pdf)
 
-[Verify](https://www.coursera.org/account/accomplishments/verify/9ER0NWZ6F896) · [PDF](./coursera-google-introduction-to-ai.pdf)
+<a href="./coursera-google-introduction-to-ai.pdf"><img src="images/coursera-google-introduction-to-ai.jpg" width="420" alt="Introduction to AI certificate"></a>
 
-What AI is, where it is used, and how to think about building and using AI systems responsibly.
+What AI is, where it is used, and using it responsibly.
 
-**Skills:** AI concepts · applications of AI · responsible / human-centered AI
+**Skills:** AI concepts · applications · responsible AI
 
 ---
 
 ## DataCamp
 
+Official lengths from each statement of accomplishment.
+
 ### Introduction to Importing Data in Python
-3 hrs · 27 Jan 2022
+**3 hrs** · 27 Jan 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/baa0abd7c4e7be17392849ad92aee013b7bad469) · [PDF](./datacamp-introduction-to-importing-data-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/baa0abd7c4e7be17392849ad92aee013b7bad469) · [PDF](./datacamp-introduction-to-importing-data-in-python.pdf)
+<a href="./datacamp-introduction-to-importing-data-in-python.pdf"><img src="images/datacamp-introduction-to-importing-data-in-python.jpg" width="480" alt="Introduction to Importing Data in Python"></a>
 
-Get data into Python from flat files (`.txt`, `.csv`), Excel / Stata / SAS / MATLAB files, and relational databases (SQLite, PostgreSQL).
+Load `.txt` / `.csv`, Excel and other statistical files, and SQL databases into Python.
 
 **Skills:** `pandas.read_csv` · Excel import · SQL from Python · file I/O
 
 ### Intermediate Importing Data in Python
-2 hrs · 1 Feb 2022
+**2 hrs** · 1 Feb 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/55f3184c90c0a9dcd357192a5881ccf0ab1b6a34) · [PDF](./datacamp-intermediate-importing-data-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/55f3184c90c0a9dcd357192a5881ccf0ab1b6a34) · [PDF](./datacamp-intermediate-importing-data-in-python.pdf)
+<a href="./datacamp-intermediate-importing-data-in-python.pdf"><img src="images/datacamp-intermediate-importing-data-in-python.jpg" width="480" alt="Intermediate Importing Data in Python"></a>
 
-Pull data from the web and APIs, and work with JSON / nested structures that real products actually return.
+Web and API data, JSON, nested structures.
 
 **Skills:** HTTP requests · APIs · JSON · web data
 
 ### Cleaning Data in Python
-4 hrs · 4 Feb 2022
+**4 hrs** · 4 Feb 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/d3b7c304f07ae7cdf3986cf8f23c736e2fd6991e) · [PDF](./datacamp-cleaning-data-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/d3b7c304f07ae7cdf3986cf8f23c736e2fd6991e) · [PDF](./datacamp-cleaning-data-in-python.pdf)
+<a href="./datacamp-cleaning-data-in-python.pdf"><img src="images/datacamp-cleaning-data-in-python.jpg" width="480" alt="Cleaning Data in Python"></a>
 
-Diagnose messy tables, fix types, handle missing values, and constrain values so analysis is trustworthy.
+Types, missing values, duplicates, and constraints so analysis is trustworthy.
 
-**Skills:** missing values · type coercion · duplicates · data validation
+**Skills:** missing values · type coercion · duplicates · validation
 
 ### Reshaping Data with pandas
-4 hrs · 8 Feb 2022
+**4 hrs** · 8 Feb 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/b12454cf82842d18f6e4517fbb0e0ccc4a727d31) · [PDF](./datacamp-reshaping-data-with-pandas.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/b12454cf82842d18f6e4517fbb0e0ccc4a727d31) · [PDF](./datacamp-reshaping-data-with-pandas.pdf)
+<a href="./datacamp-reshaping-data-with-pandas.pdf"><img src="images/datacamp-reshaping-data-with-pandas.jpg" width="480" alt="Reshaping Data with pandas"></a>
 
-Melt, pivot, stack/unstack, and join tables so each analysis starts from a tidy frame.
+Melt, pivot, and join toward tidy tables.
 
 **Skills:** `melt` / `pivot` · wide vs long · merges · tidy data
 
 ### Unsupervised Learning in Python
-4 hrs · 20 Feb 2022
+**4 hrs** · 20 Feb 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/618bd0b6ccfe52f03afe18b95bc3d5e7a0066d66) · [PDF](./datacamp-unsupervised-learning-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/618bd0b6ccfe52f03afe18b95bc3d5e7a0066d66) · [PDF](./datacamp-unsupervised-learning-in-python.pdf)
+<a href="./datacamp-unsupervised-learning-in-python.pdf"><img src="images/datacamp-unsupervised-learning-in-python.jpg" width="480" alt="Unsupervised Learning in Python"></a>
 
-Find structure without labels: clustering and dimensionality reduction on real datasets.
+Clustering and dimensionality reduction without labels.
 
-**Skills:** K-means · hierarchical clustering · t-SNE · unsupervised workflows in scikit-learn
+**Skills:** K-means · hierarchical clustering · t-SNE · scikit-learn
 
 ### Linear Classifiers in Python
-4 hrs · 20 Feb 2022
+**4 hrs** · 20 Feb 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/511201e547f2cff644c9491cd34aea3249a6c33a) · [PDF](./datacamp-linear-classifiers-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/511201e547f2cff644c9491cd34aea3249a6c33a) · [PDF](./datacamp-linear-classifiers-in-python.pdf)
+<a href="./datacamp-linear-classifiers-in-python.pdf"><img src="images/datacamp-linear-classifiers-in-python.jpg" width="480" alt="Linear Classifiers in Python"></a>
 
-Logistic regression and SVMs as linear classifiers, including how the decision boundary and regularization behave.
+Logistic regression and SVMs as linear classifiers.
 
-**Skills:** logistic regression · SVM · linear decision boundaries · scikit-learn classifiers
+**Skills:** logistic regression · SVM · decision boundaries
 
 ### Machine Learning with Tree-Based Models in Python
-5 hrs · 2 Mar 2022
+**5 hrs** · 2 Mar 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/98dd51257881d47e4467f11ad3331ab9cd4688ef) · [PDF](./datacamp-machine-learning-with-tree-based-models.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/98dd51257881d47e4467f11ad3331ab9cd4688ef) · [PDF](./datacamp-machine-learning-with-tree-based-models.pdf)
+<a href="./datacamp-machine-learning-with-tree-based-models.pdf"><img src="images/datacamp-machine-learning-with-tree-based-models.jpg" width="480" alt="Tree-Based Models"></a>
 
-Train decision trees, then bag and boost them so they capture non-linear patterns without memorising noise. Tune the hyperparameters that actually move the needle.
+Decision trees, bagging, boosting, and hyperparameter tuning.
 
-**Skills:** decision trees · bagging · random forests · boosting · hyperparameter tuning · scikit-learn ensembles
+**Skills:** decision trees · bagging · random forests · boosting · tuning
 
 ### Introduction to Deep Learning in Python
-4 hrs · 20 Mar 2022
+**4 hrs** · 20 Mar 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/f5fb68ad69a5da998f4d69faf5ab4ae6ff37ed01) · [PDF](./datacamp-introduction-to-deep-learning-in-python.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/f5fb68ad69a5da998f4d69faf5ab4ae6ff37ed01) · [PDF](./datacamp-introduction-to-deep-learning-in-python.pdf)
+<a href="./datacamp-introduction-to-deep-learning-in-python.pdf"><img src="images/datacamp-introduction-to-deep-learning-in-python.jpg" width="480" alt="Deep Learning in Python"></a>
 
-Neural nets with Keras: forward/backprop intuition, then create, compile, fit, and evaluate models; experiment with width and depth.
+Neural nets with Keras: create, compile, fit, evaluate.
 
-**Skills:** neural networks · Keras · forward & backprop · model fitting · deep learning basics
+**Skills:** neural networks · Keras · forward & backprop · model fitting
 
 ### Introduction to Power BI
-4 hrs · 22 Mar 2022
+**4 hrs** · 22 Mar 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/bc23d33c7da6efdef602031a1995ddbb7816f152) · [PDF](./datacamp-introduction-to-power-bi.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/bc23d33c7da6efdef602031a1995ddbb7816f152) · [PDF](./datacamp-introduction-to-power-bi.pdf)
+<a href="./datacamp-introduction-to-power-bi.pdf"><img src="images/datacamp-introduction-to-power-bi.jpg" width="480" alt="Introduction to Power BI"></a>
 
-Load and transform data with Power Query, build a model, and publish interactive reports.
+Power Query, data models, and interactive reports.
 
-**Skills:** Power Query · data models · interactive reports · Power BI basics
+**Skills:** Power Query · data models · Power BI reports
 
 ### Data Visualization in Power BI
-3 hrs · 22 Mar 2022
+**3 hrs** · 22 Mar 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/2c4bb297e28e6d82f18ccf19e8fd04bc7cf4c1cf) · [PDF](./datacamp-data-visualization-in-power-bi.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/2c4bb297e28e6d82f18ccf19e8fd04bc7cf4c1cf) · [PDF](./datacamp-data-visualization-in-power-bi.pdf)
+<a href="./datacamp-data-visualization-in-power-bi.pdf"><img src="images/datacamp-data-visualization-in-power-bi.jpg" width="480" alt="Data Visualization in Power BI"></a>
 
-Built-in and custom visuals (scatter, tornado, gauges) plus conditional formatting without overcrowding the canvas.
+Charts, gauges, and conditional formatting without clutter.
 
 **Skills:** Power BI visuals · conditional formatting · dashboard layout
 
 ### Understanding Data Visualization
-2 hrs · 29 Mar 2022
+**2 hrs** · 29 Mar 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/4d30366a99ea3999aa975f1fab078b2bd689c32b) · [PDF](./datacamp-understanding-data-visualization.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/4d30366a99ea3999aa975f1fab078b2bd689c32b) · [PDF](./datacamp-understanding-data-visualization.pdf)
+<a href="./datacamp-understanding-data-visualization.pdf"><img src="images/datacamp-understanding-data-visualization.jpg" width="480" alt="Understanding Data Visualization"></a>
 
-Choose the right chart, read histograms / scatter / line / bar plots, and avoid colour and shape pitfalls.
+Pick the right chart and read common plot types.
 
-**Skills:** chart selection · plot literacy · colour & encoding · communication
+**Skills:** chart selection · plot literacy · colour & encoding
 
 ### Extreme Gradient Boosting with XGBoost
-4 hrs · 8 Apr 2022
+**4 hrs** · 8 Apr 2022 · [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/14a00c0820b786ccc6b4fdc07e3e93963d42b981) · [PDF](./datacamp-extreme-gradient-boosting-with-xgboost.pdf)
 
-[Statement of accomplishment](https://www.datacamp.com/completed/statement-of-accomplishment/course/14a00c0820b786ccc6b4fdc07e3e93963d42b981) · [PDF](./datacamp-extreme-gradient-boosting-with-xgboost.pdf)
+<a href="./datacamp-extreme-gradient-boosting-with-xgboost.pdf"><img src="images/datacamp-extreme-gradient-boosting-with-xgboost.jpg" width="480" alt="XGBoost"></a>
 
-Use XGBoost with pandas and scikit-learn on real classification and regression tables — the library behind a lot of winning tabular models.
+XGBoost with pandas and scikit-learn for classification and regression.
 
-**Skills:** XGBoost · gradient boosting · classification & regression · model tuning
+**Skills:** XGBoost · gradient boosting · model tuning
