@@ -6,12 +6,17 @@ Duration is the **official listed length** of each course (Coursera hours / Data
 
 | | Count | Listed time |
 |--|------:|------------:|
-| Coursera specializations | 2 | ML 95 hrs · Math for ML 58 hrs |
-| Unique Coursera courses | 7 | 154 hrs |
-| DataCamp courses | 12 | 43 hrs |
-| **Total unique course time** | **19** | **~197 hrs** |
+| Hult BBA (Business Analytics, Finance minor) | 1 | 2018–2022 |
+| Google Data Analytics Professional Certificate (CV) | 1 | 180+ hrs |
+| Yale Financial Markets (CV) | 1 | ~33 hrs |
+| University of San Diego — Introduction to SQL (CV) | 1 | Mar 2022 |
+| IBMI Berlin — Risk Management (CV) | 1 | ~2 hrs |
+| Coursera specializations (2026) | 2 | ML 95 hrs · Math for ML 58 hrs |
+| Unique Coursera courses (2026, excl. Google Intro to AI overlap) | 7 | 154 hrs |
+| DataCamp courses (2022) | 12 | 43 hrs |
+| **ML / analytics course time with PDFs** | **19** | **~197 hrs** |
 
-Click a thumbnail for the PDF. **Verify** is the official credential page.
+Click a thumbnail for the PDF. **Verify** is the official credential page. Four CV certificates below have no PDF in this repo yet — course pages are linked until those files are added.
 
 ---
 
@@ -19,6 +24,11 @@ Click a thumbnail for the PDF. **Verify** is the official credential page.
 
 | Preview | Certificate | Duration | Completed | Links |
 |:-------:|-------------|----------:|:---------:|-------|
+| <a href="./hult-bba-business-analytics.pdf"><img src="images/hult-bba-business-analytics.jpg" width="140" alt="Hult BBA"></a> | **Bachelor of Business Administration in Business Analytics**<br>Hult International Business School · Finance minor | 2018–2022 | 14 Jun 2022 | [Verify diploma](https://www.parchment.com/u/s/s3TR) · [PDF](./hult-bba-business-analytics.pdf) |
+| | **Google Data Analytics** Professional Certificate<br>Google (from CV) | 180+ hrs | 28 May 2022 | [Course](https://www.coursera.org/professional-certificates/google-data-analytics) |
+| | **Introduction to SQL**<br>University of San Diego (from CV) | — | 22 Mar 2022 | |
+| | **Financial Markets**<br>Yale University · Robert Shiller (from CV) | ~33 hrs | — | [Course](https://www.coursera.org/learn/financial-markets-global) |
+| | **Risk Management**<br>International Business Management Institute, Berlin (from CV) | ~2 hrs | 20 May 2019 | [Course](https://www.ibm-institute.com/product/risk-management/) |
 | <a href="./coursera-stanford-machine-learning-specialization.pdf"><img src="images/coursera-stanford-machine-learning-specialization.jpg" width="140" alt="ML Specialization"></a> | **Machine Learning Specialization**<br>Stanford Online · DeepLearning.AI | 95 hrs<br>(3 courses) | 26 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/specialization/C4NCW1K7UDEG) · [PDF](./coursera-stanford-machine-learning-specialization.pdf) |
 | <a href="./coursera-imperial-mathematics-for-ml-specialization.pdf"><img src="images/coursera-imperial-mathematics-for-ml-specialization.jpg" width="140" alt="Math for ML Specialization"></a> | **Mathematics for Machine Learning**<br>Imperial College London | 58 hrs<br>(3 courses) | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/specialization/DVYL3QC0XBZU) · [PDF](./coursera-imperial-mathematics-for-ml-specialization.pdf) |
 | <a href="./coursera-stanford-supervised-ml-regression-classification.pdf"><img src="images/coursera-stanford-supervised-ml-regression-classification.jpg" width="140" alt="Supervised ML"></a> | **Supervised Machine Learning: Regression and Classification**<br>DeepLearning.AI · Stanford | 33 hrs | 25 Aug 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/ZMF61TUS1X3X) · [PDF](./coursera-stanford-supervised-ml-regression-classification.pdf) |
@@ -40,6 +50,55 @@ Click a thumbnail for the PDF. **Verify** is the official credential page.
 | <a href="./datacamp-data-visualization-in-power-bi.pdf"><img src="images/datacamp-data-visualization-in-power-bi.jpg" width="160" alt="Data Viz Power BI"></a> | **Data Visualization in Power BI**<br>DataCamp | 3 hrs | 22 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/2c4bb297e28e6d82f18ccf19e8fd04bc7cf4c1cf) · [PDF](./datacamp-data-visualization-in-power-bi.pdf) |
 | <a href="./datacamp-understanding-data-visualization.pdf"><img src="images/datacamp-understanding-data-visualization.jpg" width="160" alt="Understanding Data Viz"></a> | **Understanding Data Visualization**<br>DataCamp | 2 hrs | 29 Mar 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/4d30366a99ea3999aa975f1fab078b2bd689c32b) · [PDF](./datacamp-understanding-data-visualization.pdf) |
 | <a href="./datacamp-extreme-gradient-boosting-with-xgboost.pdf"><img src="images/datacamp-extreme-gradient-boosting-with-xgboost.jpg" width="160" alt="XGBoost"></a> | **Extreme Gradient Boosting with XGBoost**<br>DataCamp | 4 hrs | 8 Apr 2022 | [Verify](https://www.datacamp.com/completed/statement-of-accomplishment/course/14a00c0820b786ccc6b4fdc07e3e93963d42b981) · [PDF](./datacamp-extreme-gradient-boosting-with-xgboost.pdf) |
+
+---
+
+## Degree and CV certificates
+
+Listed on the Europass CV. Hult diploma is in this repo. Send the other four PDFs if you want thumbnails and verify IDs like the Coursera / DataCamp rows.
+
+### Bachelor of Business Administration in Business Analytics
+**Hult International Business School** · minor **Finance** · Sep 2018 – May 2022 · conferred **14 Jun 2022** · San Francisco · rotational program
+
+[Verify on Parchment](https://www.parchment.com/u/s/s3TR) · [PDF](./hult-bba-business-analytics.pdf)
+
+<a href="./hult-bba-business-analytics.pdf"><img src="images/hult-bba-business-analytics.jpg" width="420" alt="Hult BBA diploma"></a>
+
+NECHE / AACSB / EQUIS / AMBA. Transcript analytics sequence includes Statistics, Data Analytics, Advanced Excel, Python, Machine Learning, Data Visualization, and the Business Analytics capstone.
+
+### Google Data Analytics Professional Certificate
+**Google** · **28 May 2022** · **180+ hrs** of instruction (8–9 course series; under 6 months at ~10 hrs/week)
+
+[Course](https://www.coursera.org/professional-certificates/google-data-analytics)
+
+Prepare, clean, analyze, and visualize data with spreadsheets, SQL, Tableau, and R. Entry path to junior analyst work.
+
+**Skills:** spreadsheets · SQL · Tableau · data cleaning · visualization · stakeholder presentation
+
+### Introduction to SQL
+**University of San Diego** · **22 Mar 2022**
+
+Querying relational tables: SELECT, filters, joins, aggregations. Used later on Oracle / Teradata / Redshift at work.
+
+**Skills:** SQL · relational databases
+
+### Financial Markets
+**Yale University** · Robert Shiller · **~33 hrs**
+
+[Course](https://www.coursera.org/learn/financial-markets-global)
+
+How equity, bond, and other markets work, including behavioral finance — fits the Hult Finance minor.
+
+**Skills:** financial markets · risk and return · behavioral finance
+
+### Risk Management
+**International Business Management Institute (Berlin)** · **20 May 2019** · **~2 hrs**
+
+[Course](https://www.ibm-institute.com/product/risk-management/)
+
+Identify, assess, and respond to operational and project risk.
+
+**Skills:** risk identification · assessment · response
 
 ---
 
